@@ -3,4 +3,4 @@
 <img src="https://cdn.discordapp.com/attachments/899252787156746301/1144687030320767006/fa3c5e01811d9ad0.png" width="700">
 
 ##  Robin's wand can turn plants and mobs into food!
-<img src="https://cdn.discordapp.com/attachments/899252787156746301/1145604560107352164/robin_stick.gif" width="700">
+<img src="https://raw.githubusercontent.com/ZhuckovAlex/bushes_and_berries/dfe5ee6f102e86d1012abf3876a249585c0e7a2c/robin_stick.gif" width="700">
