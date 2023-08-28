@@ -1,5 +1,5 @@
-Contacts:<br/>
 All rights reserved<br/>
+## Contacts:<br/>
 Discord: Sanberdir<br/>
 <br/>
 VK: https://vk.com/sanberdir<br/>
