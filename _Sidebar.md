@@ -1,1 +1,1 @@
-# [Home page](https://github.com/ZhuckovAlex/bushes_and_berries/wiki)
+# [Home](https://github.com/ZhuckovAlex/bushes_and_berries/wiki)
