@@ -4,4 +4,4 @@
 
 ##  Robin's wand can turn plants and mobs into food!
 
-![](https://cdn.discordapp.com/attachments/899252787156746301/1145602134956580975/robin_stick.gif)
+![grab-landing-page](https://cdn.discordapp.com/attachments/899252787156746301/1145602134956580975/robin_stick.gif)
