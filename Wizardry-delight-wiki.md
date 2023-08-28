@@ -3,7 +3,7 @@
 <img src="https://cdn.discordapp.com/attachments/899252787156746301/1144687030320767006/fa3c5e01811d9ad0.png" width="700">
 
 # Dragolit
-##  Dragolit is located in the end. This is a mysterious ore that is rare
+##  Dragolit is located in the end. This is a mysterious ore that is rare.
 <img src="https://cdn.discordapp.com/attachments/899252787156746301/1145609190811906098/image.png" width="700">
 
 # Robin wand
