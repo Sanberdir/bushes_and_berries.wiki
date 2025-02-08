@@ -1,2 +1,2 @@
 # Welcome to the [Wizardry delight](https://legacy.curseforge.com/minecraft/mc-mods/wizardy-delight) wiki!
-<img src="https://media.forgecdn.net/attachments/718/672/wd.png" width="700">
+<img src="https://disk.yandex.ru/i/sDT9DvMlfkzyeg" width="700">
