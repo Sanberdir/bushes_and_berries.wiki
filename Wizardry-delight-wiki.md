@@ -11,4 +11,3 @@
 <img src="https://raw.githubusercontent.com/ZhuckovAlex/bushes_and_berries/dfe5ee6f102e86d1012abf3876a249585c0e7a2c/robin_stick.gif" width="700">
 
 ##  To make Robin's wand, you must first get the nether star by killing the wither. Also, find dragolit in the end.
-<img src="https://cdn.discordapp.com/attachments/899252787156746301/1145606544365473904/wither.jpg" width="700">
