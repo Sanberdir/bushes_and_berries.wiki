@@ -1,6 +1,6 @@
 # Gast's tears
 ##  Right-click on the rose of ghostly tears with a sea sponge to get Gast's tears
-<img src="https://cdn.discordapp.com/attachments/899252787156746301/1144687030320767006/fa3c5e01811d9ad0.png" width="700">
+[![ghastroseright-click.png](https://i.postimg.cc/59Cfs0KB/ghastroseright-click.png)](https://postimg.cc/RqvrFMBh)
 
 # Dragolit
 ##  Dragolit is located in the end. This is a mysterious ore that is rare.
