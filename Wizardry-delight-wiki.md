@@ -4,7 +4,7 @@
 
 # Dragolit
 ##  Dragolit is located in the end. This is a mysterious ore that is rare.
-[![ghastroseright-click.png](https://i.postimg.cc/59Cfs0KB/ghastroseright-click.png)](https://postimg.cc/RqvrFMBh)
+[![image.png](https://i.postimg.cc/g2xKYHdp/image.png)](https://postimg.cc/w1dN2J74)
 
 # Robin wand
 ##  Robin's wand can turn plants and mobs into food!
